@@ -1,0 +1,3 @@
+# gitleaks config. Used by .github/workflows/secret-scan.yml. Default rules.
+[extend]
+useDefault = true
